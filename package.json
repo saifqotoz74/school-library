@@ -1,0 +1,8 @@
+{
+  "name": "school-library",
+  "version": "1.0.0",
+  "private": true,
+  "description": "School library: books, copies, members, loans and fines. Node + Turso.",
+  "scripts": { "start": "node server.js", "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=22" }
+}
